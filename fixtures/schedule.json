@@ -1,0 +1,61 @@
+{
+  "schedules": [
+    {
+      "round": 10,
+      "date": "2026-11-26",
+      "starts": [
+        "21:00",
+        "21:35",
+        "22:10",
+        "22:45",
+        "23:20"
+      ]
+    },
+    {
+      "round": 11,
+      "date": "2026-12-03",
+      "starts": [
+        "21:00",
+        "21:35",
+        "22:10",
+        "22:45",
+        "23:20"
+      ]
+    },
+    {
+      "round": 12,
+      "date": "2026-12-10",
+      "starts": [
+        "21:00",
+        "21:35",
+        "22:10",
+        "22:45",
+        "23:20"
+      ]
+    },
+    {
+      "round": 13,
+      "date": "2026-12-17",
+      "starts": [
+        "21:00",
+        "21:35",
+        "22:10",
+        "22:45",
+        "23:20"
+      ]
+    },
+    {
+      "round": 14,
+      "date": "2026-12-24",
+      "starts": [
+        "21:00",
+        "21:35",
+        "22:10",
+        "22:45",
+        "23:20"
+      ]
+    }
+  ],
+  "_previewFixture": true,
+  "_previewNote": "Captured public GET from https://astanabl.kz for local preview only. Not a replacement data model. The app still requests the live endpoint paths."
+}
