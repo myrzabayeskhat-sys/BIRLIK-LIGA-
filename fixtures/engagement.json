@@ -1,0 +1,2831 @@
+{
+  "poll": {
+    "season": 2026,
+    "round": 10,
+    "opensAt": "2026-11-26T18:50:00.000Z",
+    "closesAt": "2026-12-03T16:00:00.000Z",
+    "candidates": [
+      {
+        "id": "MUZTAU|7",
+        "team": "MUZTAU",
+        "number": 7,
+        "name": "Өміршат",
+        "goals": 3,
+        "yellow": 0,
+        "red": 0
+      },
+      {
+        "id": "ESIL|7",
+        "team": "ESIL",
+        "number": 7,
+        "name": "Ұлан",
+        "goals": 3,
+        "yellow": 1,
+        "red": 0
+      },
+      {
+        "id": "DOSTAR|7",
+        "team": "DOSTAR",
+        "number": 7,
+        "name": "Болат",
+        "goals": 3,
+        "yellow": 1,
+        "red": 0
+      },
+      {
+        "id": "TURAN|1",
+        "team": "TURAN",
+        "number": 1,
+        "name": "Есхат",
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "saves": 9
+      }
+    ]
+  },
+  "stats": {
+    "SAUR": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 10,
+        "yellow": 1,
+        "red": 0,
+        "value": 4200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 4200000
+          },
+          {
+            "round": 8,
+            "value": 4200000
+          },
+          {
+            "round": 9,
+            "value": 4200000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 10,
+        "yellow": 0,
+        "red": 0,
+        "value": 3800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 3400000
+          },
+          {
+            "round": 8,
+            "value": 3800000
+          },
+          {
+            "round": 9,
+            "value": 3800000
+          }
+        ],
+        "scoringMatches": 3,
+        "latestGoals": 2
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "JEBE": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 8,
+        "yellow": 2,
+        "red": 0,
+        "value": 4100000,
+        "delta": 750000,
+        "history": [
+          {
+            "round": 7,
+            "value": 3000000
+          },
+          {
+            "round": 8,
+            "value": 3350000
+          },
+          {
+            "round": 9,
+            "value": 4100000
+          }
+        ],
+        "scoringMatches": 3,
+        "latestGoals": 0
+      },
+      {
+        "goals": 6,
+        "yellow": 2,
+        "red": 0,
+        "value": 3300000,
+        "delta": 300000,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 3000000
+          },
+          {
+            "round": 9,
+            "value": 3300000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 0
+      },
+      {
+        "goals": 8,
+        "yellow": 0,
+        "red": 0,
+        "value": 3800000,
+        "delta": 1200000,
+        "history": [
+          {
+            "round": 7,
+            "value": 2600000
+          },
+          {
+            "round": 8,
+            "value": 2600000
+          },
+          {
+            "round": 9,
+            "value": 3800000
+          }
+        ],
+        "scoringMatches": 3,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 6,
+        "yellow": 0,
+        "red": 0,
+        "value": 3000000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 2600000
+          },
+          {
+            "round": 8,
+            "value": 2600000
+          },
+          {
+            "round": 9,
+            "value": 3000000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 1,
+        "red": 0,
+        "value": 950000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 950000
+          },
+          {
+            "round": 9,
+            "value": 950000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "ZERDELI": [
+      {
+        "goals": 7,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 5
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 1,
+        "red": 0,
+        "value": 1750000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1350000
+          },
+          {
+            "round": 9,
+            "value": 1750000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 7,
+        "yellow": 0,
+        "red": 0,
+        "value": 3000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 3000000
+          },
+          {
+            "round": 8,
+            "value": 3000000
+          },
+          {
+            "round": 9,
+            "value": 3000000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "DOSTAR": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 8,
+        "yellow": 0,
+        "red": 0,
+        "value": 4200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 3800000
+          },
+          {
+            "round": 8,
+            "value": 4200000
+          },
+          {
+            "round": 9,
+            "value": 4200000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 2
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 15,
+        "yellow": 1,
+        "red": 0,
+        "value": 6600000,
+        "delta": 1200000,
+        "history": [
+          {
+            "round": 7,
+            "value": 5000000
+          },
+          {
+            "round": 8,
+            "value": 5400000
+          },
+          {
+            "round": 9,
+            "value": 6600000
+          }
+        ],
+        "scoringMatches": 3,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 2,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "ESIL": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 15,
+        "yellow": 1,
+        "red": 0,
+        "value": 5800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 5800000
+          },
+          {
+            "round": 8,
+            "value": 5800000
+          },
+          {
+            "round": 9,
+            "value": 5800000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 4,
+        "yellow": 0,
+        "red": 0,
+        "value": 2600000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2600000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 1
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "QOSSHY": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 800000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 6,
+        "yellow": 0,
+        "red": 0,
+        "value": 3400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 3000000
+          },
+          {
+            "round": 8,
+            "value": 3400000
+          },
+          {
+            "round": 9,
+            "value": 3400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 1,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "MUZTAU": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 5,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 1,
+        "red": 0,
+        "value": 2200000,
+        "delta": 800000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 0
+      },
+      {
+        "goals": 11,
+        "yellow": 1,
+        "red": 0,
+        "value": 4950000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 4600000
+          },
+          {
+            "round": 8,
+            "value": 4950000
+          },
+          {
+            "round": 9,
+            "value": 4950000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "TURAN": [
+      {
+        "goals": 1,
+        "yellow": 1,
+        "red": 0,
+        "value": 1350000,
+        "delta": -50000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1350000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 1
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 5,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 12,
+        "yellow": 0,
+        "red": 0,
+        "value": 5400000,
+        "delta": 800000,
+        "history": [
+          {
+            "round": 7,
+            "value": 4200000
+          },
+          {
+            "round": 8,
+            "value": 4600000
+          },
+          {
+            "round": 9,
+            "value": 5400000
+          }
+        ],
+        "scoringMatches": 3,
+        "latestGoals": 1
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 3,
+        "yellow": 1,
+        "red": 0,
+        "value": 1800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 1
+      },
+      {
+        "goals": 7,
+        "yellow": 0,
+        "red": 0,
+        "value": 3800000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 3400000
+          },
+          {
+            "round": 8,
+            "value": 3400000
+          },
+          {
+            "round": 9,
+            "value": 3800000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 4,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 2,
+        "latestGoals": 1
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ],
+    "ULINGIR": [
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 7,
+        "yellow": 0,
+        "red": 0,
+        "value": 3400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2600000
+          },
+          {
+            "round": 8,
+            "value": 3400000
+          },
+          {
+            "round": 9,
+            "value": 3400000
+          }
+        ],
+        "scoringMatches": 3,
+        "latestGoals": 1
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1400000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1400000
+          },
+          {
+            "round": 9,
+            "value": 1400000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 2200000
+          },
+          {
+            "round": 8,
+            "value": 2200000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 2,
+        "yellow": 0,
+        "red": 0,
+        "value": 1800000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1400000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 1800000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 3,
+        "yellow": 0,
+        "red": 0,
+        "value": 2200000,
+        "delta": 400000,
+        "history": [
+          {
+            "round": 7,
+            "value": 1800000
+          },
+          {
+            "round": 8,
+            "value": 1800000
+          },
+          {
+            "round": 9,
+            "value": 2200000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 0
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      },
+      {
+        "goals": 1,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 1,
+        "latestGoals": 1
+      },
+      {
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "value": 1000000,
+        "delta": 0,
+        "history": [
+          {
+            "round": 7,
+            "value": 1000000
+          },
+          {
+            "round": 8,
+            "value": 1000000
+          },
+          {
+            "round": 9,
+            "value": 1000000
+          }
+        ],
+        "scoringMatches": 0,
+        "latestGoals": 0
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "10-0",
+      "round": 10,
+      "index": 0,
+      "teams": [
+        "MUZTAU",
+        "ULINGIR"
+      ],
+      "startsAt": "2026-11-26T16:00:00.000Z"
+    },
+    {
+      "id": "10-1",
+      "round": 10,
+      "index": 1,
+      "teams": [
+        "TURAN",
+        "DOSTAR"
+      ],
+      "startsAt": "2026-11-26T16:35:00.000Z"
+    },
+    {
+      "id": "10-2",
+      "round": 10,
+      "index": 2,
+      "teams": [
+        "QOSSHY",
+        "JEBE"
+      ],
+      "startsAt": "2026-11-26T17:10:00.000Z"
+    },
+    {
+      "id": "10-3",
+      "round": 10,
+      "index": 3,
+      "teams": [
+        "ZERDELI",
+        "DOSTAR"
+      ],
+      "startsAt": "2026-11-26T17:45:00.000Z"
+    },
+    {
+      "id": "10-4",
+      "round": 10,
+      "index": 4,
+      "teams": [
+        "SAUR",
+        "ESIL"
+      ],
+      "startsAt": "2026-11-26T18:20:00.000Z"
+    },
+    {
+      "id": "11-0",
+      "round": 11,
+      "index": 0,
+      "teams": [
+        "QOSSHY",
+        "ESIL"
+      ],
+      "startsAt": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "id": "11-1",
+      "round": 11,
+      "index": 1,
+      "teams": [
+        "ZERDELI",
+        "TURAN"
+      ],
+      "startsAt": "2026-12-03T16:35:00.000Z"
+    },
+    {
+      "id": "11-2",
+      "round": 11,
+      "index": 2,
+      "teams": [
+        "MUZTAU",
+        "DOSTAR"
+      ],
+      "startsAt": "2026-12-03T17:10:00.000Z"
+    },
+    {
+      "id": "11-3",
+      "round": 11,
+      "index": 3,
+      "teams": [
+        "JEBE",
+        "SAUR"
+      ],
+      "startsAt": "2026-12-03T17:45:00.000Z"
+    },
+    {
+      "id": "11-4",
+      "round": 11,
+      "index": 4,
+      "teams": [
+        "ZERDELI",
+        "ULINGIR"
+      ],
+      "startsAt": "2026-12-03T18:20:00.000Z"
+    },
+    {
+      "id": "12-0",
+      "round": 12,
+      "index": 0,
+      "teams": [
+        "ZERDELI",
+        "SAUR"
+      ],
+      "startsAt": "2026-12-10T16:00:00.000Z"
+    },
+    {
+      "id": "12-1",
+      "round": 12,
+      "index": 1,
+      "teams": [
+        "TURAN",
+        "ESIL"
+      ],
+      "startsAt": "2026-12-10T16:35:00.000Z"
+    },
+    {
+      "id": "12-2",
+      "round": 12,
+      "index": 2,
+      "teams": [
+        "QOSSHY",
+        "MUZTAU"
+      ],
+      "startsAt": "2026-12-10T17:10:00.000Z"
+    },
+    {
+      "id": "12-3",
+      "round": 12,
+      "index": 3,
+      "teams": [
+        "DOSTAR",
+        "ULINGIR"
+      ],
+      "startsAt": "2026-12-10T17:45:00.000Z"
+    },
+    {
+      "id": "12-4",
+      "round": 12,
+      "index": 4,
+      "teams": [
+        "JEBE",
+        "ESIL"
+      ],
+      "startsAt": "2026-12-10T18:20:00.000Z"
+    },
+    {
+      "id": "13-0",
+      "round": 13,
+      "index": 0,
+      "teams": [
+        "TURAN",
+        "ULINGIR"
+      ],
+      "startsAt": "2026-12-17T16:00:00.000Z"
+    },
+    {
+      "id": "13-1",
+      "round": 13,
+      "index": 1,
+      "teams": [
+        "JEBE",
+        "MUZTAU"
+      ],
+      "startsAt": "2026-12-17T16:35:00.000Z"
+    },
+    {
+      "id": "13-2",
+      "round": 13,
+      "index": 2,
+      "teams": [
+        "ZERDELI",
+        "ESIL"
+      ],
+      "startsAt": "2026-12-17T17:10:00.000Z"
+    },
+    {
+      "id": "13-3",
+      "round": 13,
+      "index": 3,
+      "teams": [
+        "QOSSHY",
+        "DOSTAR"
+      ],
+      "startsAt": "2026-12-17T17:45:00.000Z"
+    },
+    {
+      "id": "13-4",
+      "round": 13,
+      "index": 4,
+      "teams": [
+        "TURAN",
+        "SAUR"
+      ],
+      "startsAt": "2026-12-17T18:20:00.000Z"
+    },
+    {
+      "id": "14-0",
+      "round": 14,
+      "index": 0,
+      "teams": [
+        "SAUR",
+        "DOSTAR"
+      ],
+      "startsAt": "2026-12-24T16:00:00.000Z"
+    },
+    {
+      "id": "14-1",
+      "round": 14,
+      "index": 1,
+      "teams": [
+        "ESIL",
+        "MUZTAU"
+      ],
+      "startsAt": "2026-12-24T16:35:00.000Z"
+    },
+    {
+      "id": "14-2",
+      "round": 14,
+      "index": 2,
+      "teams": [
+        "QOSSHY",
+        "ULINGIR"
+      ],
+      "startsAt": "2026-12-24T17:10:00.000Z"
+    },
+    {
+      "id": "14-3",
+      "round": 14,
+      "index": 3,
+      "teams": [
+        "JEBE",
+        "TURAN"
+      ],
+      "startsAt": "2026-12-24T17:45:00.000Z"
+    },
+    {
+      "id": "14-4",
+      "round": 14,
+      "index": 4,
+      "teams": [
+        "QOSSHY",
+        "ZERDELI"
+      ],
+      "startsAt": "2026-12-24T18:20:00.000Z"
+    }
+  ],
+  "format": {
+    "starters": 5,
+    "label": "5 ойыншы · 1 қақпашы + 4 алаң ойыншысы"
+  },
+  "recordedEventRounds": [
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pollHistory": [
+    {
+      "season": 2026,
+      "round": 9,
+      "opensAt": "2026-11-19T18:50:00.000Z",
+      "closesAt": "2026-11-26T16:00:00.000Z",
+      "candidates": [
+        {
+          "id": "DOSTAR|10",
+          "team": "DOSTAR",
+          "name": "Ерсін",
+          "number": 10,
+          "goals": 3,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "id": "JEBE|10",
+          "team": "JEBE",
+          "name": "Екпін",
+          "number": 10,
+          "goals": 3,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "id": "MUZTAU|9",
+          "team": "MUZTAU",
+          "name": "Қанат",
+          "number": 9,
+          "goals": 2,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "id": "QOSSHY|84",
+          "team": "QOSSHY",
+          "name": "Уахит",
+          "number": 84,
+          "goals": 2,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "counts": {
+        "QOSSHY|84": 1
+      }
+    }
+  ],
+  "bestLineup": {
+    "round": 11,
+    "outfield": [
+      {
+        "team": "ZERDELI",
+        "name": "Ерсін",
+        "number": 11,
+        "goals": 5
+      },
+      {
+        "team": "DOSTAR",
+        "name": "Есбол",
+        "number": 8,
+        "goals": 2
+      },
+      {
+        "team": "SAUR",
+        "name": "Нұролла",
+        "number": 7,
+        "goals": 2
+      },
+      {
+        "team": "DOSTAR",
+        "name": "Болат",
+        "number": 7,
+        "goals": 2
+      }
+    ],
+    "keeper": {
+      "team": "ZERDELI",
+      "name": "Қуантай",
+      "number": 14,
+      "saves": 6
+    }
+  },
+  "_previewFixture": true,
+  "_previewNote": "Captured public GET from https://astanabl.kz for local preview only. Not a replacement data model. The app still requests the live endpoint paths."
+}

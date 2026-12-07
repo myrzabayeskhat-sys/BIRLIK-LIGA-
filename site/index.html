@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BIRLIK LIGA 2026 — Астана, 35+ футзал. Ойын кестесі, нәтиже, турнирлік кесте.">
+<title>BIRLIK LIGA · Матч күні</title>
+<link rel="icon" href="assets/abl-favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/golos/fonts.css">
+<link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/golos.css">
+</head>
+<body>
+<a class="skip" href="#main">Мазмұнға өту</a>
+<header id="top">
+  <div class="shell topbar">
+    <a class="brand" href="#home" data-route="home">
+      <img src="assets/abl-logo.svg" alt="BIRLIK LIGA" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-name" id="brandName">ASTANA BIRLIK LIGA</span>
+        <small>35+ ФУТЗАЛ · АСТАНА</small>
+      </span>
+    </a>
+  </div>
+  <div class="shell navline">
+    <nav id="siteNav" class="site-nav" aria-label="Негізгі мәзір">
+      <a href="#home" data-route="home" aria-current="page">Басты бет</a>
+      <a href="#fixtures" data-route="fixtures">Ойын кестесі</a>
+      <a href="#standings" data-route="standings">Турнирлік кесте</a>
+      <a href="#scorers" data-route="scorers">Сұрмергендер</a>
+      <a href="#roster" data-route="roster">Командалар</a>
+      <a href="#journal" data-route="journal">Шолу және бейне</a>
+      <a href="#transfer" data-route="transfer">Трансфер</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="shell">
+  <div id="status" class="pageStatus" role="status">Жүктелуде…</div>
+  <div id="app" hidden>
+    <section class="intro">
+      <p class="kicker" id="introKicker">BIRLIK LIGA 2026</p>
+      <h1>Матч күні</h1>
+      <p id="introDate"></p>
+    </section>
+    <div class="board">
+      <section class="deck" aria-label="Алдағы матчтар" tabindex="0">
+        <div class="deckViewport">
+          <div class="swiper" id="cardSwiper"><div class="swiper-wrapper" id="cardSlides"></div></div>
+        </div>
+        <div class="deckControl">
+          <button type="button" id="deckPrev" class="ablSecondary ablIcon" aria-label="Алдыңғы матч">‹</button>
+          <div id="deckCount" role="status" aria-live="polite"></div>
+          <button type="button" id="deckNext" class="ablSecondary ablIcon" aria-label="Келесі матч">›</button>
+        </div>
+        <div id="dots"></div>
+        <div class="deckBottom">
+          <span>← Сырғытыңыз →</span>
+          <button type="button" id="allFixtures" class="ablQuiet" data-route="fixtures">Толық кесте</button>
+        </div>
+      </section>
+      <section class="panel" id="fixturePanel" aria-label="Матчтар">
+        <div class="tabs" role="tablist" id="scheduleMode" data-mode="next" aria-label="Кесте және нәтиже">
+          <button id="tabNext" type="button" role="tab" aria-selected="true">Кесте</button>
+          <button id="tabPrev" type="button" role="tab" aria-selected="false" tabindex="-1">Нәтиже</button>
+        </div>
+        <p class="panelTitle" id="listHeading"></p>
+        <div id="list"></div>
+      </section>
+    </div>
+    <div class="ribbon">
+      <span id="ribbonText"></span>
+      <button type="button" id="ribbonOpen" class="ablQuiet">Оқиғалар</button>
+    </div>
+    <div class="homeVideo">
+      <button type="button" id="exampleVideo" class="ablPrimary">SAUR – ESIL · Қайталауды көру</button>
+    </div>
+    <div class="shortcuts" aria-label="Бөлімдер">
+      <button type="button" class="ablSecondary" data-route="standings">Турнирлік кесте</button>
+      <button type="button" class="ablSecondary" data-route="scorers">Сұрмергендер</button>
+      <button type="button" class="ablSecondary" data-route="roster">Ойыншылар</button>
+      <button type="button" class="ablSecondary" data-route="journal">Шолу және бейне</button>
+      <button type="button" class="ablSecondary" data-route="transfer">Трансфер</button>
+      <button type="button" class="ablSecondary" data-route="actions">Әрекет үлгілері</button>
+    </div>
+  </div>
+</main>
+<footer class="shell bottom">
+  <a href="https://astanabl.kz/">Ресми сайт: astanabl.kz</a>
+  <a href="https://www.youtube.com/@posttrue600" target="_blank" rel="noopener">YouTube</a>
+  <a href="https://www.instagram.com/birlik_liga?obrf=bDk3dXhncHc0enpu" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://2gis.kz/astana/geo/70000001085680339" target="_blank" rel="noopener">2GIS · Ozen Arena</a>
+  <button type="button" class="ablQuiet" id="installOpen">Басты экранға қосу</button>
+  <span id="dataNote"></span>
+  <span class="fontproof" lang="kk">Әә Ғғ Ққ Ңң Өө Ұұ Үү Һһ Іі</span>
+</footer>
+
+<dialog id="sheet" aria-labelledby="sheetTeams">
+  <div class="sheetHead">
+    <div style="flex:1;min-width:0">
+      <div class="wide" style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <small id="sheetLabel">BIRLIK LIGA</small>
+        <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+      </div>
+      <div class="scores" id="sheetTeams"></div>
+      <p class="centerMeta" id="centerMeta"></p>
+    </div>
+  </div>
+  <div class="sheetBody" id="sheetBody"></div>
+</dialog>
+
+<dialog id="fullSchedule" aria-labelledby="fullScheduleTitle">
+  <div class="scheduleHead">
+    <div><small>BIRLIK LIGA 2026</small><h2 id="fullScheduleTitle">Толық ойын кестесі</h2></div>
+    <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+  </div>
+  <div class="scheduleBody">
+    <div class="scheduleBar">
+      <button type="button" id="priorRound" class="ablSecondary ablIcon" aria-label="Алдыңғы тур">‹</button>
+      <label for="roundSelect">Тур</label>
+      <select id="roundSelect"></select>
+      <button type="button" id="nextRound" class="ablSecondary ablIcon" aria-label="Келесі тур">›</button>
+    </div>
+    <p id="roundNote"></p>
+    <div id="allGames"></div>
+  </div>
+</dialog>
+
+<dialog id="rankDialog" aria-labelledby="rankTitle">
+  <div class="rankHead">
+    <div><small>BIRLIK LIGA 2026</small><h2 id="rankTitle">Лига кестелері</h2></div>
+    <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+  </div>
+  <div class="rankBody">
+    <div id="rankTabs" role="tablist" aria-label="Кестелер">
+      <button id="rank-standings" type="button" role="tab" data-pane="standings">Ұпай</button>
+      <button id="rank-scorers" type="button" role="tab" data-pane="scorers">Сұрмергендер</button>
+      <button id="rank-roster" type="button" role="tab" data-pane="roster">Ойыншылар</button>
+    </div>
+    <section id="rankPane" role="tabpanel">
+      <div class="rankIntro" id="rankIntro"></div>
+      <div class="rankTools" id="rankTools"></div>
+      <div id="rankRows"></div>
+    </section>
+  </div>
+</dialog>
+
+<dialog id="featureDialog" aria-labelledby="featureTitle">
+  <div class="featureHead">
+    <div><small>BIRLIK LIGA 2026</small><h2 id="featureTitle"></h2></div>
+    <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+  </div>
+  <div class="featureBody">
+    <div id="featureTabs" role="tablist"></div>
+    <div id="featurePane" class="featurePane" role="tabpanel"></div>
+  </div>
+</dialog>
+
+<dialog id="actionLab" aria-labelledby="actionLabTitle">
+  <div class="actionLabHead">
+    <div><small>BIRLIK LIGA 2026</small><h2 id="actionLabTitle">Әрекет үлгілері</h2></div>
+    <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+  </div>
+  <div class="actionBody">
+    <p>Кіру мен жариялау осы бетте өндіріс серверіне жіберілмейді. Төмендегі күйлер тек көрініс.</p>
+    <div class="labSamples" aria-label="Түйме деңгейлері">
+      <button type="button" class="ablPrimary">Матчқа өту</button>
+      <button type="button" class="ablSecondary">2GIS</button>
+      <button type="button" class="ablQuiet">Мәтіндік әрекет</button>
+      <button type="button" class="ablPrimary" disabled>Қолжетімсіз</button>
+    </div>
+    <div id="labGrid" class="labGrid"></div>
+  </div>
+</dialog>
+
+<dialog id="playerDialog" aria-labelledby="playerTitle">
+  <div class="sheetHead">
+    <div><small>ОЙЫНШЫ</small><h2 id="playerTitle"></h2></div>
+    <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+  </div>
+  <div class="sheetBody" id="playerBody"></div>
+</dialog>
+
+<dialog id="installDialog" aria-labelledby="installTitle">
+  <div class="sheetHead">
+    <div><small>BIRLIK LIGA</small><h2 id="installTitle">Басты экранға қосу</h2></div>
+    <button type="button" class="iconClose" data-close aria-label="Жабу">×</button>
+  </div>
+  <div class="sheetBody">
+    <p><strong>iPhone Safari.</strong> Бөлісу → Басты экранға қосу.</p>
+    <p><strong>Android Chrome.</strong> Мәзір → Басты экранға қосу.</p>
+  </div>
+</dialog>
+
+<script src="vendor/swiper/swiper-bundle.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

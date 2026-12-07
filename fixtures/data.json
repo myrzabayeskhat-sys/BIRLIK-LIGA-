@@ -1,0 +1,3448 @@
+{
+  "standings": [
+    [
+      1,
+      "SAUR",
+      13,
+      9,
+      2,
+      2,
+      "34:20",
+      "+14",
+      7,
+      1,
+      29
+    ],
+    [
+      2,
+      "TURAN",
+      12,
+      8,
+      1,
+      3,
+      "39:15",
+      "+24",
+      4,
+      0,
+      25
+    ],
+    [
+      3,
+      "DOSTAR",
+      13,
+      7,
+      4,
+      2,
+      "36:21",
+      "+15",
+      7,
+      0,
+      25
+    ],
+    [
+      4,
+      "ESIL",
+      12,
+      6,
+      2,
+      4,
+      "30:22",
+      "+8",
+      6,
+      0,
+      20
+    ],
+    [
+      5,
+      "MUZTAU",
+      13,
+      6,
+      2,
+      5,
+      "27:20",
+      "+7",
+      4,
+      0,
+      20
+    ],
+    [
+      6,
+      "JEBE",
+      13,
+      3,
+      3,
+      7,
+      "33:50",
+      "-17",
+      9,
+      2,
+      12
+    ],
+    [
+      7,
+      "QOSSHY",
+      12,
+      3,
+      2,
+      7,
+      "19:26",
+      "-7",
+      5,
+      1,
+      11
+    ],
+    [
+      8,
+      "ULINGIR",
+      13,
+      2,
+      4,
+      7,
+      "20:34",
+      "-14",
+      3,
+      0,
+      10
+    ],
+    [
+      9,
+      "ZERDELI",
+      13,
+      3,
+      0,
+      10,
+      "25:55",
+      "-30",
+      3,
+      1,
+      9
+    ]
+  ],
+  "scorers": [
+    [
+      1,
+      "Ерсін",
+      "DOSTAR",
+      10,
+      15
+    ],
+    [
+      1,
+      "Ұлан",
+      "ESIL",
+      7,
+      15
+    ],
+    [
+      3,
+      "Нәжи",
+      "TURAN",
+      10,
+      12
+    ],
+    [
+      4,
+      "Али",
+      "MUZTAU",
+      17,
+      11
+    ],
+    [
+      5,
+      "Қанат Ш.",
+      "SAUR",
+      5,
+      10
+    ],
+    [
+      5,
+      "Нұролла",
+      "SAUR",
+      23,
+      10
+    ],
+    [
+      7,
+      "Берік",
+      "DOSTAR",
+      6,
+      8
+    ],
+    [
+      7,
+      "Қайнар",
+      "JEBE",
+      8,
+      8
+    ],
+    [
+      7,
+      "Екпін",
+      "JEBE",
+      10,
+      8
+    ],
+    [
+      10,
+      "Ризабек",
+      "TURAN",
+      17,
+      7
+    ],
+    [
+      10,
+      "Барлық",
+      "ZERDELI",
+      8,
+      7
+    ],
+    [
+      10,
+      "Дұман",
+      "ULINGIR",
+      7,
+      7
+    ],
+    [
+      13,
+      "Жандос",
+      "QOSSHY",
+      10,
+      6
+    ],
+    [
+      13,
+      "Қайсар",
+      "JEBE",
+      9,
+      6
+    ],
+    [
+      13,
+      "Садет",
+      "JEBE",
+      2,
+      6
+    ],
+    [
+      16,
+      "Жанас",
+      "TURAN",
+      7,
+      5
+    ],
+    [
+      16,
+      "Өміршат",
+      "MUZTAU",
+      7,
+      5
+    ],
+    [
+      16,
+      "Болат",
+      "DOSTAR",
+      7,
+      5
+    ],
+    [
+      16,
+      "Ерсін",
+      "ZERDELI",
+      11,
+      5
+    ],
+    [
+      20,
+      "Айдын",
+      "ESIL",
+      10,
+      4
+    ],
+    [
+      20,
+      "Ерзат",
+      "TURAN",
+      23,
+      4
+    ],
+    [
+      22,
+      "Қанат Н.",
+      "SAUR",
+      7,
+      3
+    ],
+    [
+      22,
+      "Жанабіл",
+      "ULINGIR",
+      14,
+      3
+    ],
+    [
+      22,
+      "Есхат",
+      "ZERDELI",
+      5,
+      3
+    ],
+    [
+      22,
+      "Мейіржан",
+      "DOSTAR",
+      9,
+      3
+    ],
+    [
+      22,
+      "Жалын",
+      "ESIL",
+      5,
+      3
+    ],
+    [
+      22,
+      "Есболат",
+      "ZERDELI",
+      17,
+      3
+    ],
+    [
+      22,
+      "Ердос",
+      "SAUR",
+      22,
+      3
+    ],
+    [
+      22,
+      "Тілеухан",
+      "ULINGIR",
+      19,
+      3
+    ],
+    [
+      22,
+      "Қанат",
+      "MUZTAU",
+      9,
+      3
+    ],
+    [
+      22,
+      "Шалқар",
+      "TURAN",
+      13,
+      3
+    ],
+    [
+      32,
+      "Ришат",
+      "ESIL",
+      4,
+      2
+    ],
+    [
+      32,
+      "Ербол",
+      "QOSSHY",
+      7,
+      2
+    ],
+    [
+      32,
+      "Алмас",
+      "SAUR",
+      8,
+      2
+    ],
+    [
+      32,
+      "Биғат",
+      "TURAN",
+      55,
+      2
+    ],
+    [
+      32,
+      "Қайнар",
+      "ULINGIR",
+      17,
+      2
+    ],
+    [
+      32,
+      "Арыс",
+      "ZERDELI",
+      7,
+      2
+    ],
+    [
+      32,
+      "Болат",
+      "ZERDELI",
+      2,
+      2
+    ],
+    [
+      32,
+      "Даулет",
+      "ZERDELI",
+      9,
+      2
+    ],
+    [
+      32,
+      "Уахит",
+      "QOSSHY",
+      84,
+      2
+    ],
+    [
+      32,
+      "Даурен",
+      "QOSSHY",
+      86,
+      2
+    ],
+    [
+      32,
+      "Мұса",
+      "SAUR",
+      6,
+      2
+    ],
+    [
+      32,
+      "Сәлім",
+      "MUZTAU",
+      12,
+      2
+    ],
+    [
+      32,
+      "Ақыл",
+      "ESIL",
+      11,
+      2
+    ],
+    [
+      32,
+      "Мұхтар",
+      "TURAN",
+      3,
+      2
+    ],
+    [
+      32,
+      "Азамат",
+      "TURAN",
+      12,
+      2
+    ],
+    [
+      32,
+      "Есбол",
+      "DOSTAR",
+      8,
+      2
+    ],
+    [
+      48,
+      "Есхат",
+      "TURAN",
+      1,
+      1
+    ],
+    [
+      48,
+      "Бекзат",
+      "DOSTAR",
+      5,
+      1
+    ],
+    [
+      48,
+      "Ермұрат",
+      "ESIL",
+      8,
+      1
+    ],
+    [
+      48,
+      "Өркен",
+      "ESIL",
+      6,
+      1
+    ],
+    [
+      48,
+      "Парлан",
+      "JEBE",
+      5,
+      1
+    ],
+    [
+      48,
+      "Ерлік",
+      "MUZTAU",
+      6,
+      1
+    ],
+    [
+      48,
+      "Меллат",
+      "MUZTAU",
+      46,
+      1
+    ],
+    [
+      48,
+      "Қадылет",
+      "MUZTAU",
+      8,
+      1
+    ],
+    [
+      48,
+      "Көкей",
+      "QOSSHY",
+      9,
+      1
+    ],
+    [
+      48,
+      "Ахмет",
+      "SAUR",
+      19,
+      1
+    ],
+    [
+      48,
+      "Өркен",
+      "ZERDELI",
+      10,
+      1
+    ],
+    [
+      48,
+      "Жұмабек",
+      "ULINGIR",
+      5,
+      1
+    ],
+    [
+      48,
+      "Кенжехан",
+      "SAUR",
+      18,
+      1
+    ],
+    [
+      48,
+      "Қоныс",
+      "MUZTAU",
+      11,
+      1
+    ],
+    [
+      48,
+      "Батыл",
+      "ULINGIR",
+      18,
+      1
+    ],
+    [
+      48,
+      "Мұрат",
+      "JEBE",
+      4,
+      1
+    ],
+    [
+      48,
+      "Мұхит",
+      "JEBE",
+      17,
+      1
+    ],
+    [
+      48,
+      "Айдос",
+      "ESIL",
+      11,
+      1
+    ],
+    [
+      48,
+      "Нұрболат",
+      "MUZTAU",
+      11,
+      1
+    ],
+    [
+      48,
+      "Базың",
+      "DOSTAR",
+      17,
+      1
+    ],
+    [
+      48,
+      "Ерзат",
+      "QOSSHY",
+      23,
+      1
+    ],
+    [
+      48,
+      "Ернұр",
+      "JEBE",
+      7,
+      1
+    ],
+    [
+      48,
+      "Шеризат",
+      "ESIL",
+      9,
+      1
+    ],
+    [
+      48,
+      "Нұрболат",
+      "TURAN",
+      6,
+      1
+    ],
+    [
+      48,
+      "Қанат",
+      "SAUR",
+      10,
+      1
+    ],
+    [
+      48,
+      "Еркін",
+      "ULINGIR",
+      23,
+      1
+    ]
+  ],
+  "games": [
+    [
+      "QOSSHY",
+      "ZERDELI",
+      5,
+      0
+    ],
+    [
+      "JEBE",
+      "TURAN",
+      0,
+      4
+    ],
+    [
+      "QOSSHY",
+      "ULINGIR",
+      3,
+      1
+    ],
+    [
+      "ESIL",
+      "MUZTAU",
+      4,
+      2
+    ],
+    [
+      "SAUR",
+      "DOSTAR",
+      0,
+      0
+    ],
+    [
+      "TURAN",
+      "SAUR",
+      1,
+      3
+    ],
+    [
+      "QOSSHY",
+      "DOSTAR",
+      1,
+      0
+    ],
+    [
+      "ZERDELI",
+      "ESIL",
+      2,
+      9
+    ],
+    [
+      "JEBE",
+      "MUZTAU",
+      2,
+      5
+    ],
+    [
+      "TURAN",
+      "ULINGIR",
+      1,
+      2
+    ],
+    [
+      "JEBE",
+      "ESIL",
+      3,
+      2
+    ],
+    [
+      "DOSTAR",
+      "ULINGIR",
+      5,
+      1
+    ],
+    [
+      "QOSSHY",
+      "MUZTAU",
+      0,
+      2
+    ],
+    [
+      "TURAN",
+      "ESIL",
+      1,
+      0
+    ],
+    [
+      "ZERDELI",
+      "SAUR",
+      2,
+      6
+    ],
+    [
+      "ZERDELI",
+      "ULINGIR",
+      2,
+      3
+    ],
+    [
+      "JEBE",
+      "SAUR",
+      4,
+      7
+    ],
+    [
+      "MUZTAU",
+      "DOSTAR",
+      1,
+      1
+    ],
+    [
+      "ZERDELI",
+      "TURAN",
+      1,
+      5
+    ],
+    [
+      "QOSSHY",
+      "ESIL",
+      1,
+      1
+    ],
+    [
+      "SAUR",
+      "ESIL",
+      3,
+      1
+    ],
+    [
+      "ZERDELI",
+      "DOSTAR",
+      2,
+      4
+    ],
+    [
+      "QOSSHY",
+      "JEBE",
+      4,
+      5
+    ],
+    [
+      "TURAN",
+      "DOSTAR",
+      6,
+      3
+    ],
+    [
+      "MUZTAU",
+      "ULINGIR",
+      2,
+      2
+    ],
+    [
+      "DOSTAR",
+      "JEBE",
+      6,
+      1
+    ],
+    [
+      "SAUR",
+      "MUZTAU",
+      2,
+      1
+    ],
+    [
+      "ESIL",
+      "ULINGIR",
+      4,
+      2
+    ],
+    [
+      "QOSSHY",
+      "TURAN",
+      0,
+      5
+    ],
+    [
+      "ZERDELI",
+      "JEBE",
+      4,
+      1
+    ],
+    [
+      "DOSTAR",
+      "ESIL",
+      2,
+      2
+    ],
+    [
+      "TURAN",
+      "MUZTAU",
+      1,
+      2
+    ],
+    [
+      "JEBE",
+      "ULINGIR",
+      1,
+      1
+    ],
+    [
+      "SAUR",
+      "QOSSHY",
+      2,
+      0
+    ],
+    [
+      "MUZTAU",
+      "ZERDELI",
+      0,
+      2
+    ],
+    [
+      "SAUR",
+      "ULINGIR",
+      0,
+      0
+    ],
+    [
+      "SAUR",
+      "ULINGIR",
+      2,
+      1
+    ],
+    [
+      "ZERDELI",
+      "MUZTAU",
+      0,
+      2
+    ],
+    [
+      "QOSSHY",
+      "SAUR",
+      1,
+      2
+    ],
+    [
+      "JEBE",
+      "ULINGIR",
+      3,
+      3
+    ],
+    [
+      "TURAN",
+      "MUZTAU",
+      2,
+      0
+    ],
+    [
+      "DOSTAR",
+      "ESIL",
+      2,
+      0
+    ],
+    [
+      "ZERDELI",
+      "JEBE",
+      3,
+      7
+    ],
+    [
+      "QOSSHY",
+      "TURAN",
+      2,
+      5
+    ],
+    [
+      "ESIL",
+      "ULINGIR",
+      2,
+      1
+    ],
+    [
+      "SAUR",
+      "MUZTAU",
+      0,
+      4
+    ],
+    [
+      "JEBE",
+      "DOSTAR",
+      3,
+      5
+    ],
+    [
+      "MUZTAU",
+      "ULINGIR",
+      4,
+      0
+    ],
+    [
+      "TURAN",
+      "DOSTAR",
+      1,
+      1
+    ],
+    [
+      "QOSSHY",
+      "JEBE",
+      2,
+      2
+    ],
+    [
+      "ZERDELI",
+      "DOSTAR",
+      1,
+      3
+    ],
+    [
+      "SAUR",
+      "ESIL",
+      3,
+      4
+    ],
+    [
+      "QOSSHY",
+      "ESIL",
+      0,
+      1
+    ],
+    [
+      "ZERDELI",
+      "TURAN",
+      1,
+      7
+    ],
+    [
+      "MUZTAU",
+      "DOSTAR",
+      2,
+      4
+    ],
+    [
+      "JEBE",
+      "SAUR",
+      1,
+      4
+    ],
+    [
+      "ZERDELI",
+      "ULINGIR",
+      5,
+      3
+    ]
+  ],
+  "rounds": [
+    [
+      "AB",
+      "CD",
+      "AI",
+      "GH",
+      "EF"
+    ],
+    [
+      "DE",
+      "AF",
+      "BG",
+      "CH",
+      "DI"
+    ],
+    [
+      "CG",
+      "FI",
+      "AH",
+      "DG",
+      "BE"
+    ],
+    [
+      "BI",
+      "CE",
+      "HF",
+      "BD",
+      "AG"
+    ],
+    [
+      "EG",
+      "BF",
+      "AC",
+      "DF",
+      "HI"
+    ],
+    [
+      "CF",
+      "EH",
+      "GI",
+      "AD",
+      "BC"
+    ],
+    [
+      "FG",
+      "DH",
+      "CI",
+      "AE",
+      "BH",
+      "EI"
+    ],
+    [
+      "EI",
+      "BH",
+      "AE",
+      "CI",
+      "DH",
+      "FG"
+    ],
+    [
+      "BC",
+      "AD",
+      "GI",
+      "EH",
+      "CF"
+    ],
+    [
+      "HI",
+      "DF",
+      "AC",
+      "BF",
+      "EG"
+    ],
+    [
+      "AG",
+      "BD",
+      "HF",
+      "CE",
+      "BI"
+    ],
+    [
+      "BE",
+      "DG",
+      "AH",
+      "FI",
+      "CG"
+    ],
+    [
+      "DI",
+      "CH",
+      "BG",
+      "AF",
+      "DE"
+    ],
+    [
+      "EF",
+      "GH",
+      "AI",
+      "CD",
+      "AB"
+    ]
+  ],
+  "names": [
+    "QOSSHY",
+    "ZERDELI",
+    "JEBE",
+    "TURAN",
+    "SAUR",
+    "DOSTAR",
+    "ESIL",
+    "MUZTAU",
+    "ULINGIR"
+  ],
+  "rosters": {
+    "SAUR": {
+      "title": "SAUR FC",
+      "season": "2026–2027",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Байдолла",
+          "number": 1,
+          "provisionalNumber": true,
+          "birthYear": 1985
+        },
+        {
+          "name": "Қанат Ш.",
+          "number": 5,
+          "birthYear": 1988
+        },
+        {
+          "name": "Мұса",
+          "number": 6,
+          "birthYear": 1991
+        },
+        {
+          "name": "Қанат Н.",
+          "number": 7,
+          "birthYear": 1989
+        },
+        {
+          "name": "Алмас",
+          "number": 8,
+          "birthYear": 1989
+        },
+        {
+          "name": "Ахмет",
+          "number": 12,
+          "provisionalNumber": true,
+          "birthYear": 1983
+        },
+        {
+          "name": "Жанат",
+          "number": 21,
+          "provisionalNumber": true,
+          "birthYear": 1989
+        },
+        {
+          "name": "Ердос",
+          "number": 22,
+          "provisionalNumber": true,
+          "birthYear": 1982
+        },
+        {
+          "name": "Нурдолла",
+          "number": 23,
+          "birthYear": 1991
+        },
+        {
+          "name": "Кежен",
+          "number": 24,
+          "provisionalNumber": true,
+          "birthYear": 1983
+        },
+        {
+          "name": "Сержан",
+          "number": 29,
+          "provisionalNumber": true,
+          "birthYear": 1985
+        },
+        {
+          "name": "Рысбай Бибол",
+          "birthYear": 1989,
+          "number": null,
+          "birthDate": "1989-05-20"
+        }
+      ]
+    },
+    "JEBE": {
+      "title": "FC JEBE",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Ризабек",
+          "number": 1,
+          "birthYear": 1984
+        },
+        {
+          "name": "Мұрат",
+          "number": 4,
+          "birthYear": 1988
+        },
+        {
+          "name": "Парланбек Мизамқан",
+          "number": 5,
+          "birthYear": 1989
+        },
+        {
+          "name": "Қайнар",
+          "number": 8,
+          "birthYear": 1988
+        },
+        {
+          "name": "Қайсар Сенбек",
+          "number": 9,
+          "birthYear": 1987
+        },
+        {
+          "name": "Екпын",
+          "number": 10,
+          "birthYear": 1991
+        },
+        {
+          "name": "Мұқатай Мұхит",
+          "number": 17,
+          "birthYear": 1986
+        },
+        {
+          "name": "Шәкерхан Садет",
+          "number": 2,
+          "birthYear": 1987
+        },
+        {
+          "name": "Шадыман",
+          "birthYear": 1991,
+          "number": 66
+        },
+        {
+          "name": "Ернур",
+          "birthYear": 1991,
+          "number": 7
+        },
+        {
+          "name": "Жалын",
+          "birthYear": 1991,
+          "number": 30,
+          "birthDate": "1991-05-15"
+        }
+      ]
+    },
+    "ZERDELI": {
+      "title": "ZERDELI CITY",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Ерсін",
+          "number": 2,
+          "provisionalNumber": true,
+          "birthYear": 1990
+        },
+        {
+          "name": "Есқат",
+          "number": 5,
+          "provisionalNumber": true,
+          "birthYear": 1986
+        },
+        {
+          "name": "Арыс",
+          "number": 7,
+          "provisionalNumber": false,
+          "birthYear": 1986
+        },
+        {
+          "name": "Барлық",
+          "number": 8,
+          "provisionalNumber": false,
+          "birthYear": 1990
+        },
+        {
+          "name": "Даулет",
+          "number": 9,
+          "provisionalNumber": false,
+          "birthYear": 1986
+        },
+        {
+          "name": "Болат",
+          "number": 12,
+          "provisionalNumber": true,
+          "birthYear": 1990
+        },
+        {
+          "name": "Қуантай",
+          "number": 14,
+          "provisionalNumber": true,
+          "birthYear": 1985
+        },
+        {
+          "name": "Ернұр",
+          "number": 20,
+          "provisionalNumber": true,
+          "birthYear": 1991
+        },
+        {
+          "name": "Есболат",
+          "number": 22,
+          "provisionalNumber": true,
+          "birthYear": 1984
+        },
+        {
+          "name": "Мұсахан",
+          "number": 23,
+          "provisionalNumber": true,
+          "birthYear": 1986
+        },
+        {
+          "name": "Ерзат",
+          "number": 25,
+          "provisionalNumber": true,
+          "birthYear": 1987
+        }
+      ]
+    },
+    "DOSTAR": {
+      "title": "DOSTAR FC",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Кастер",
+          "birthYear": 1986,
+          "number": 1
+        },
+        {
+          "name": "Бегзат",
+          "birthYear": 1989,
+          "number": 5
+        },
+        {
+          "name": "Берік",
+          "birthYear": 1987,
+          "number": 6
+        },
+        {
+          "name": "Боке",
+          "birthYear": 1988,
+          "number": 7
+        },
+        {
+          "name": "Есбол",
+          "birthYear": 1986,
+          "number": 8
+        },
+        {
+          "name": "Мейіржан",
+          "birthYear": 1988,
+          "number": 9
+        },
+        {
+          "name": "Ерсін",
+          "birthYear": 1988,
+          "number": 10
+        },
+        {
+          "name": "Базын",
+          "birthYear": 1987,
+          "number": 87
+        },
+        {
+          "name": "Арай",
+          "birthYear": 1986,
+          "number": null
+        },
+        {
+          "name": "Қанат",
+          "birthYear": 1990,
+          "number": null
+        },
+        {
+          "name": "Бауыржан",
+          "birthYear": 1986,
+          "number": null
+        }
+      ]
+    },
+    "ESIL": {
+      "title": "ESIL FC",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Аймурат",
+          "birthYear": 1986,
+          "number": 1
+        },
+        {
+          "name": "Танаш",
+          "birthYear": 1990,
+          "number": 3
+        },
+        {
+          "name": "Ришат",
+          "birthYear": 1988,
+          "number": 4
+        },
+        {
+          "name": "Жалын",
+          "birthYear": 1984,
+          "number": 5
+        },
+        {
+          "name": "Оркен",
+          "birthYear": 1984,
+          "number": 6
+        },
+        {
+          "name": "Улан",
+          "birthYear": 1981,
+          "number": 7
+        },
+        {
+          "name": "Шеризат",
+          "birthYear": 1986,
+          "number": 9
+        },
+        {
+          "name": "Айдын",
+          "birthYear": 1981,
+          "number": 10
+        },
+        {
+          "name": "Акыл",
+          "birthYear": 1982,
+          "number": 11
+        },
+        {
+          "name": "Шалқар",
+          "birthYear": 1984,
+          "number": 24
+        },
+        {
+          "name": "Айдос",
+          "birthYear": 1981,
+          "number": 8,
+          "birthDate": "1981-01-30"
+        },
+        {
+          "name": "Жұмабек",
+          "birthYear": 1987,
+          "number": 2,
+          "birthDate": "1987-08-30"
+        }
+      ]
+    },
+    "QOSSHY": {
+      "title": "QOSSHY FC",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Сағи",
+          "birthYear": 1991,
+          "number": 1
+        },
+        {
+          "name": "Вахи",
+          "birthYear": 1984,
+          "number": 84
+        },
+        {
+          "name": "Ербол",
+          "birthYear": 1986,
+          "number": 7,
+          "captain": true
+        },
+        {
+          "name": "Көкей",
+          "birthYear": 1987,
+          "number": 9
+        },
+        {
+          "name": "Жандос",
+          "birthYear": 1986,
+          "number": 10
+        },
+        {
+          "name": "Қызырбек",
+          "birthYear": 1985,
+          "number": 12
+        },
+        {
+          "name": "Кенже",
+          "birthYear": 1985,
+          "number": 85
+        },
+        {
+          "name": "Дәурен",
+          "birthYear": 1986,
+          "number": 86
+        },
+        {
+          "name": "Жәйнәр",
+          "birthYear": 1987,
+          "number": 87
+        },
+        {
+          "name": "Марат",
+          "birthYear": 1988,
+          "number": 88
+        },
+        {
+          "name": "Қаният",
+          "birthYear": 1982,
+          "number": null
+        },
+        {
+          "name": "Арыстан",
+          "birthYear": 1987,
+          "number": 90
+        }
+      ]
+    },
+    "MUZTAU": {
+      "title": "MUZTAU FC",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Ерқазы",
+          "birthYear": 1988,
+          "number": 1
+        },
+        {
+          "name": "Ерлік",
+          "birthYear": 1991,
+          "number": 6
+        },
+        {
+          "name": "Өміршат",
+          "birthYear": 1988,
+          "number": 7
+        },
+        {
+          "name": "Қадылет",
+          "birthYear": 1990,
+          "number": 8
+        },
+        {
+          "name": "Қанат",
+          "birthYear": 1988,
+          "number": 9
+        },
+        {
+          "name": "Нұрболат",
+          "birthYear": 1985,
+          "number": 10
+        },
+        {
+          "name": "Қоныс",
+          "birthYear": 1989,
+          "number": 11
+        },
+        {
+          "name": "Сәлім",
+          "birthYear": 1991,
+          "number": 12
+        },
+        {
+          "name": "Әли",
+          "birthYear": 1981,
+          "number": 17
+        },
+        {
+          "name": "Меллат",
+          "birthYear": 1980,
+          "number": 46
+        },
+        {
+          "name": "Нұрлыбек",
+          "birthYear": 1986,
+          "number": 86
+        },
+        {
+          "name": "Жанат",
+          "birthYear": 1982,
+          "number": 22
+        }
+      ]
+    },
+    "TURAN": {
+      "title": "TURAN FC",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Есхат",
+          "birthYear": 1985,
+          "number": 1
+        },
+        {
+          "name": "Шеризат",
+          "birthYear": 1984,
+          "number": 2
+        },
+        {
+          "name": "Мұхтар",
+          "birthYear": 1985,
+          "number": 3
+        },
+        {
+          "name": "Нұрбош",
+          "birthYear": 1984,
+          "number": 6
+        },
+        {
+          "name": "Жанас",
+          "birthYear": 1991,
+          "number": 7
+        },
+        {
+          "name": "Нәжи",
+          "birthYear": 1988,
+          "number": 10
+        },
+        {
+          "name": "Тоқтар",
+          "birthYear": 1987,
+          "number": 11
+        },
+        {
+          "name": "Азамат",
+          "birthYear": 1986,
+          "number": 12
+        },
+        {
+          "name": "Шалқар",
+          "birthYear": 1990,
+          "number": 13
+        },
+        {
+          "name": "Ризабек",
+          "birthYear": 1988,
+          "number": 17
+        },
+        {
+          "name": "Ерзат",
+          "birthYear": 1984,
+          "number": 23
+        },
+        {
+          "name": "Биғат",
+          "birthYear": 1988,
+          "number": 55
+        }
+      ]
+    },
+    "ULINGIR": {
+      "title": "ULINGIR FC",
+      "showNumbers": true,
+      "players": [
+        {
+          "name": "Алғабек Бөке",
+          "birthYear": 1991,
+          "number": 4
+        },
+        {
+          "name": "Думан Жұмахан",
+          "birthYear": 1989,
+          "number": 7
+        },
+        {
+          "name": "Ертай",
+          "birthYear": 1984,
+          "number": 9
+        },
+        {
+          "name": "Биданбек",
+          "birthYear": 1976,
+          "number": 10
+        },
+        {
+          "name": "Орман",
+          "birthYear": 1989,
+          "number": 11
+        },
+        {
+          "name": "Батыл",
+          "birthYear": 1990,
+          "number": 18
+        },
+        {
+          "name": "Жанабыл",
+          "birthYear": 1990,
+          "number": 14
+        },
+        {
+          "name": "Қайнар",
+          "birthYear": 1989,
+          "number": 17
+        },
+        {
+          "name": "Тілеухан",
+          "birthYear": 1990,
+          "number": 12
+        },
+        {
+          "name": "Нұртай",
+          "birthYear": 1986,
+          "number": 21
+        },
+        {
+          "name": "Қадан Еркін",
+          "birthYear": 1987,
+          "number": 23
+        },
+        {
+          "name": "Қайрат",
+          "birthYear": 1988,
+          "number": 3
+        }
+      ]
+    }
+  },
+  "matchVideos": [
+    {
+      "round": 7,
+      "teams": [
+        "ULINGIR",
+        "JEBE"
+      ],
+      "videoId": "vmCOoyfk5gU",
+      "url": "https://youtu.be/vmCOoyfk5gU?si=aGbPg973YezJtqa_"
+    },
+    {
+      "round": 7,
+      "teams": [
+        "TURAN",
+        "MUZTAU"
+      ],
+      "videoId": "ZNgpOqBS2L8",
+      "url": "https://youtu.be/ZNgpOqBS2L8?si=dYzPh8J4bLukUXGf"
+    },
+    {
+      "round": 7,
+      "teams": [
+        "DOSTAR",
+        "ESIL"
+      ],
+      "videoId": "WY_Aoe9vypk",
+      "url": "https://youtu.be/WY_Aoe9vypk?si=eDbZD-Y2IDZmHiXf"
+    },
+    {
+      "round": 6,
+      "teams": [
+        "ESIL",
+        "ULINGIR"
+      ],
+      "videoId": "RZhsLoptkUg",
+      "url": "https://youtu.be/RZhsLoptkUg?si=d6n-poyDC3IJDIJR"
+    },
+    {
+      "round": 6,
+      "teams": [
+        "QOSSHY",
+        "TURAN"
+      ],
+      "videoId": "epbYNlZgEkw",
+      "url": "https://youtu.be/epbYNlZgEkw?si=EjgbwJZL-2pZFE97"
+    },
+    {
+      "round": 6,
+      "teams": [
+        "ZERDELI",
+        "JEBE"
+      ],
+      "videoId": "Y_R3FqTWW08",
+      "url": "https://youtu.be/Y_R3FqTWW08?si=pM9GKTLrRcjMSy2l"
+    },
+    {
+      "round": 6,
+      "teams": [
+        "DOSTAR",
+        "JEBE"
+      ],
+      "videoId": "TdhQDPokWlQ",
+      "url": "https://youtu.be/TdhQDPokWlQ?si=xrF0h4MzuGfvSbmh"
+    },
+    {
+      "round": 6,
+      "teams": [
+        "SAUR",
+        "MUZTAU"
+      ],
+      "videoId": "ubE58OEFVpw",
+      "url": "https://youtu.be/ubE58OEFVpw?si=JV_qlLKcPgONNVxZ"
+    },
+    {
+      "round": 4,
+      "teams": [
+        "QOSSHY",
+        "ESIL"
+      ],
+      "url": "https://youtu.be/VxFbifM8H7o?si=b7ufn0Qi6HHzdvyu",
+      "videoId": "VxFbifM8H7o"
+    },
+    {
+      "round": 4,
+      "teams": [
+        "DOSTAR",
+        "MUZTAU"
+      ],
+      "url": "https://youtu.be/tMzz3J1I7RQ?si=Da9MnMBBPRUNA-pR",
+      "videoId": "tMzz3J1I7RQ"
+    },
+    {
+      "round": 4,
+      "teams": [
+        "TURAN",
+        "ZERDELI"
+      ],
+      "url": "https://youtu.be/YsSGS4vs4Jo?si=I8jdxMJoU7FPx0CO",
+      "videoId": "YsSGS4vs4Jo"
+    },
+    {
+      "round": 4,
+      "teams": [
+        "JEBE",
+        "SAUR"
+      ],
+      "url": "https://youtu.be/wnz-bqmM1Nk?si=mW63_TblFAh_daBC",
+      "videoId": "wnz-bqmM1Nk"
+    },
+    {
+      "round": 4,
+      "teams": [
+        "ZERDELI",
+        "ULINGIR"
+      ],
+      "url": "https://youtu.be/ZHiIwvdtnEI?si=tVZZ8yaq4cybzm6g",
+      "videoId": "ZHiIwvdtnEI"
+    },
+    {
+      "round": 3,
+      "teams": [
+        "ZERDELI",
+        "SAUR"
+      ],
+      "videoId": "fjE6M5Orxpw",
+      "url": "https://youtu.be/fjE6M5Orxpw?si=gQzw6CrklTdeWi2J"
+    },
+    {
+      "round": 3,
+      "teams": [
+        "MUZTAU",
+        "QOSSHY"
+      ],
+      "videoId": "vWbt0CpwkNw",
+      "url": "https://youtu.be/vWbt0CpwkNw?si=Kv9VaH9KCDi5cmgH"
+    },
+    {
+      "round": 3,
+      "teams": [
+        "TURAN",
+        "ESIL"
+      ],
+      "videoId": "jsXcWIBWeys",
+      "url": "https://youtu.be/jsXcWIBWeys?si=iiBbB3OarEsel2-s"
+    },
+    {
+      "round": 3,
+      "teams": [
+        "DOSTAR",
+        "ULINGIR"
+      ],
+      "videoId": "BWOsrEkFac8",
+      "url": "https://youtu.be/BWOsrEkFac8?si=Sp7ZSw4KM--m_LoD"
+    },
+    {
+      "round": 3,
+      "teams": [
+        "JEBE",
+        "ESIL"
+      ],
+      "videoId": "eAV8TW-rwv4",
+      "url": "https://youtu.be/eAV8TW-rwv4?si=OcqxybD3FLrzMpEE"
+    },
+    {
+      "round": 2,
+      "teams": [
+        "TURAN",
+        "ULINGIR"
+      ],
+      "videoId": "Zo_XEj8Evq4",
+      "url": "https://youtu.be/Zo_XEj8Evq4?si=nhKm_2gTpbFFtT1q"
+    },
+    {
+      "round": 2,
+      "teams": [
+        "JEBE",
+        "MUZTAU"
+      ],
+      "videoId": "pV3yQzHlhwE",
+      "url": "https://youtu.be/pV3yQzHlhwE?si=YDrmUUBQqrCo90WA"
+    },
+    {
+      "round": 2,
+      "teams": [
+        "ESIL",
+        "ZERDELI"
+      ],
+      "videoId": "te6AL8eTsT0",
+      "url": "https://youtu.be/te6AL8eTsT0?si=LihuhiwW_t0P6BYE"
+    },
+    {
+      "round": 2,
+      "teams": [
+        "QOSSHY",
+        "DOSTAR"
+      ],
+      "videoId": "fPYHx_s8g-M",
+      "url": "https://youtu.be/fPYHx_s8g-M?si=Ff3VDR1FLNN9Xtn4"
+    },
+    {
+      "round": 2,
+      "teams": [
+        "TURAN",
+        "SAUR"
+      ],
+      "videoId": "m6nmmGr7Wgo",
+      "url": "https://youtu.be/m6nmmGr7Wgo?si=lGTMKPUTjUNeH_Xz"
+    },
+    {
+      "round": 1,
+      "teams": [
+        "DOSTAR",
+        "SAUR"
+      ],
+      "videoId": "ckMU8HurpqQ",
+      "url": "https://youtu.be/ckMU8HurpqQ?si=lc4DNV_RIOWJ13Ie"
+    },
+    {
+      "round": 1,
+      "teams": [
+        "MUZTAU",
+        "ESIL"
+      ],
+      "videoId": "fCIdaHVqY0c",
+      "url": "https://youtu.be/fCIdaHVqY0c?si=jZ0LnpFVnR2BE12L"
+    },
+    {
+      "round": 1,
+      "teams": [
+        "QOSSHY",
+        "ULINGIR"
+      ],
+      "videoId": "c-6MG_ohhHA",
+      "url": "https://youtu.be/c-6MG_ohhHA?si=rIZSeu6cm49Baz7k"
+    },
+    {
+      "round": 1,
+      "teams": [
+        "JEBE",
+        "TURAN"
+      ],
+      "videoId": "RfRvYSvX7oI",
+      "url": "https://youtu.be/RfRvYSvX7oI?si=8syoVy83bmUWQuhn"
+    },
+    {
+      "round": 7,
+      "teams": [
+        "QOSSHY",
+        "SAUR"
+      ],
+      "videoId": "4cUAW1hsxZs",
+      "url": "https://youtu.be/4cUAW1hsxZs?si=ergT-R1yH0fjUkVQ"
+    },
+    {
+      "round": 7,
+      "teams": [
+        "ZERDELI",
+        "MUZTAU"
+      ],
+      "videoId": "XtMF_3n0v28",
+      "url": "https://youtu.be/XtMF_3n0v28?si=JallL3KEjSIWNoGk"
+    },
+    {
+      "round": 7,
+      "teams": [
+        "SAUR",
+        "ULINGIR"
+      ],
+      "videoId": "iUg8QUwAKaM",
+      "url": "https://youtu.be/iUg8QUwAKaM?si=YlgpX55GEGlkYEbZ"
+    },
+    {
+      "round": 8,
+      "teams": [
+        "DOSTAR",
+        "ESIL"
+      ],
+      "videoId": "5XNAGKv4_88",
+      "url": "https://youtu.be/5XNAGKv4_88?si=Q8LK4vgrgwp4Jvkv"
+    },
+    {
+      "round": 8,
+      "teams": [
+        "TURAN",
+        "MUZTAU"
+      ],
+      "videoId": "84Q7n4FO7Fc",
+      "url": "https://youtu.be/84Q7n4FO7Fc?si=FGfWB2uu_924sGsK"
+    },
+    {
+      "round": 8,
+      "teams": [
+        "JEBE",
+        "ULINGIR"
+      ],
+      "videoId": "PsuxGUKQJnQ",
+      "url": "https://youtu.be/PsuxGUKQJnQ?si=sUH4uaGZsQsmh8tr"
+    },
+    {
+      "round": 8,
+      "teams": [
+        "QOSSHY",
+        "SAUR"
+      ],
+      "videoId": "oNBc-_Q7mhY",
+      "url": "https://youtu.be/oNBc-_Q7mhY?si=nVa9wn2H3cvdQVFd"
+    },
+    {
+      "round": 8,
+      "teams": [
+        "ZERDELI",
+        "MUZTAU"
+      ],
+      "videoId": "AYjd0FzpEio",
+      "url": "https://youtu.be/AYjd0FzpEio?si=gnpYdoSlx6iS7Kkr"
+    },
+    {
+      "round": 8,
+      "teams": [
+        "SAUR",
+        "ULINGIR"
+      ],
+      "videoId": "mzhqNMWB59U",
+      "url": "https://youtu.be/mzhqNMWB59U?si=p_GJ7aHr3AA5IBDn"
+    },
+    {
+      "round": 10,
+      "teams": [
+        "SAUR",
+        "ESIL"
+      ],
+      "videoId": "40y4F_LIoTw",
+      "url": "https://youtu.be/40y4F_LIoTw?si=_AWK0fgPZ-2F3qxk"
+    },
+    {
+      "round": 10,
+      "teams": [
+        "ZERDELI",
+        "DOSTAR"
+      ],
+      "videoId": "gWRCfs80InU",
+      "url": "https://youtu.be/gWRCfs80InU?si=kVo81Az3jr60H27Z"
+    },
+    {
+      "round": 10,
+      "teams": [
+        "QOSSHY",
+        "JEBE"
+      ],
+      "videoId": "Sk0RS1zJzIY",
+      "url": "https://youtu.be/Sk0RS1zJzIY?si=2mOn42bnvGPxnn8p"
+    },
+    {
+      "round": 10,
+      "teams": [
+        "TURAN",
+        "DOSTAR"
+      ],
+      "videoId": "d76dSKSQygg",
+      "url": "https://youtu.be/d76dSKSQygg?si=gUh8lMr4lUXR_dEw"
+    },
+    {
+      "round": 10,
+      "teams": [
+        "MUZTAU",
+        "ULINGIR"
+      ],
+      "videoId": "oF2m_ipX9Hk",
+      "url": "https://youtu.be/oF2m_ipX9Hk?si=6xYWkKSOzFLnFbjo"
+    },
+    {
+      "round": 9,
+      "teams": [
+        "JEBE",
+        "DOSTAR"
+      ],
+      "videoId": "JLOZIjOsrGo",
+      "url": "https://youtu.be/JLOZIjOsrGo?si=G0YvzOdQ68dC2nk7"
+    },
+    {
+      "round": 9,
+      "teams": [
+        "SAUR",
+        "MUZTAU"
+      ],
+      "videoId": "3RVWl_ZaWgo",
+      "url": "https://youtu.be/3RVWl_ZaWgo?si=-F50Q9g0OLNa8mhS"
+    },
+    {
+      "round": 9,
+      "teams": [
+        "ESIL",
+        "ULINGIR"
+      ],
+      "videoId": "lZUHR74B-AM",
+      "url": "https://youtu.be/lZUHR74B-AM?si=FrL_tf6-rAita3bl"
+    },
+    {
+      "round": 9,
+      "teams": [
+        "QOSSHY",
+        "TURAN"
+      ],
+      "videoId": "6DX3Blx0eVI",
+      "url": "https://youtu.be/6DX3Blx0eVI?si=NQeq9Z_amp2XLTth"
+    },
+    {
+      "round": 9,
+      "teams": [
+        "ZERDELI",
+        "JEBE"
+      ],
+      "videoId": "Ci7lY2R-CCw",
+      "url": "https://youtu.be/Ci7lY2R-CCw?si=5JSXUsCjGd2JpoUg"
+    },
+    {
+      "round": 5,
+      "teams": [
+        "TURAN",
+        "DOSTAR"
+      ],
+      "videoId": "ekYyifhjWbc",
+      "url": "https://youtu.be/ekYyifhjWbc?si=_AiH5dX2ZxFG09zJ"
+    },
+    {
+      "round": 5,
+      "teams": [
+        "QOSSHY",
+        "JEBE"
+      ],
+      "videoId": "7JPmPtDWI64",
+      "url": "https://youtu.be/7JPmPtDWI64?si=xLegENRk5BWZg0vk"
+    },
+    {
+      "round": 5,
+      "teams": [
+        "ZERDELI",
+        "DOSTAR"
+      ],
+      "videoId": "yqsiDSePSdM",
+      "url": "https://youtu.be/yqsiDSePSdM?si=TFrlMiFimnEh3hqW"
+    },
+    {
+      "round": 5,
+      "teams": [
+        "SAUR",
+        "ESIL"
+      ],
+      "videoId": "4xfnnrzNnyQ",
+      "url": "https://youtu.be/4xfnnrzNnyQ?si=qpnoF2vdhdYzCYVA"
+    }
+  ],
+  "formations": {
+    "SAUR": {
+      "shape": "1-2-1",
+      "starters": [
+        0,
+        1,
+        4,
+        2,
+        3
+      ],
+      "bench": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "basis": "jersey-number"
+    },
+    "JEBE": {
+      "shape": "1-2-1",
+      "starters": [
+        0,
+        1,
+        3,
+        5,
+        4
+      ],
+      "bench": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "basis": "jersey-number"
+    },
+    "ZERDELI": {
+      "shape": "1-2-1",
+      "starters": [
+        5,
+        0,
+        3,
+        4,
+        1
+      ],
+      "bench": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "basis": "jersey-number"
+    },
+    "DOSTAR": {
+      "shape": "1-2-1",
+      "starters": [
+        0,
+        4,
+        6,
+        5,
+        1
+      ],
+      "bench": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "basis": "jersey-number"
+    },
+    "ESIL": {
+      "shape": "1-2-1",
+      "starters": [
+        0,
+        7,
+        6,
+        1,
+        2
+      ],
+      "bench": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "basis": "jersey-number"
+    },
+    "QOSSHY": {
+      "shape": "1-2-1",
+      "starters": [
+        1,
+        4,
+        3,
+        0,
+        2
+      ],
+      "bench": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "basis": "jersey-number"
+    },
+    "MUZTAU": {
+      "shape": "1-2-1",
+      "starters": [
+        0,
+        3,
+        5,
+        4,
+        1
+      ],
+      "bench": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "basis": "jersey-number"
+    },
+    "TURAN": {
+      "shape": "1-2-1",
+      "starters": [
+        0,
+        1,
+        5,
+        3,
+        4
+      ],
+      "bench": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "basis": "jersey-number"
+    },
+    "ULINGIR": {
+      "shape": "1-2-1",
+      "starters": [
+        5,
+        0,
+        3,
+        1,
+        2
+      ],
+      "bench": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "basis": "jersey-number"
+    }
+  },
+  "honors": {
+    "TURAN": [
+      {
+        "competition": "Бірлік Лига",
+        "place": 2,
+        "date": "2022-04-02"
+      },
+      {
+        "competition": "Бірлік Кубок",
+        "place": 1,
+        "date": "2022-05-09"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 1,
+        "date": "2022-11-20"
+      },
+      {
+        "competition": "Бірлік Кубок",
+        "place": 1,
+        "date": "2022-12-16"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 1,
+        "date": "2023-03-10"
+      },
+      {
+        "competition": "Алматы Наурыз Кубок",
+        "place": 1,
+        "date": "2023-03-22"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 1,
+        "date": "2023-12-01"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 2,
+        "date": "2024-01-01"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 3,
+        "date": "2025-01-06"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 2,
+        "date": "2026-02-01"
+      },
+      {
+        "competition": "Бірлік Лига",
+        "place": 2,
+        "date": "2026-04-30"
+      },
+      {
+        "competition": "Бірлік Кубок",
+        "place": 3,
+        "date": "2026-05-09"
+      }
+    ]
+  },
+  "completedRound": 11,
+  "updatedAt": "2026-12-03",
+  "round6ScorerAdditions": [
+    [
+      "DOSTAR",
+      6,
+      "Берік",
+      2
+    ],
+    [
+      "DOSTAR",
+      10,
+      "Ерсін",
+      2
+    ],
+    [
+      "DOSTAR",
+      9,
+      "Мейіржан",
+      2
+    ],
+    [
+      "JEBE",
+      10,
+      "Екпін",
+      1
+    ],
+    [
+      "SAUR",
+      23,
+      "Нұролла",
+      1
+    ],
+    [
+      "MUZTAU",
+      8,
+      "Қадылет",
+      1
+    ],
+    [
+      "ESIL",
+      10,
+      "Айдын",
+      2
+    ],
+    [
+      "ESIL",
+      5,
+      "Жалын",
+      1
+    ],
+    [
+      "ESIL",
+      7,
+      "Ұлан",
+      1
+    ],
+    [
+      "ULINGIR",
+      19,
+      "Тілеухан",
+      1
+    ],
+    [
+      "ULINGIR",
+      7,
+      "Думан",
+      1
+    ],
+    [
+      "TURAN",
+      55,
+      "Биғат",
+      1
+    ],
+    [
+      "TURAN",
+      17,
+      "Ризабек",
+      1
+    ],
+    [
+      "TURAN",
+      10,
+      "Нәжи",
+      2
+    ],
+    [
+      "TURAN",
+      3,
+      "Мұхтар",
+      1
+    ],
+    [
+      "ZERDELI",
+      17,
+      "Есболат",
+      2
+    ],
+    [
+      "ZERDELI",
+      8,
+      "Барлық",
+      2
+    ],
+    [
+      "JEBE",
+      8,
+      "Қайнар",
+      1
+    ]
+  ],
+  "round6OwnGoal": {
+    "player": "Ерлік",
+    "number": 6,
+    "team": "MUZTAU",
+    "beneficiary": "SAUR",
+    "minute": 24
+  },
+  "round7Events": [
+    [
+      "⚽ Мейіржан #9 · 21′",
+      "⚽ Берік #6 · 22′"
+    ],
+    [
+      "⚽ Жалын #5 · 7′",
+      "⚽ Ұлан #7 · 12′",
+      "🟨 Шалқар"
+    ],
+    [
+      "⚽ Нәжи"
+    ],
+    [
+      "⚽ Әли ×2"
+    ],
+    [
+      "⚽ Садет"
+    ],
+    [
+      "⚽ Жұмабек #5"
+    ],
+    [
+      "⚽ Кенжехан #18",
+      "⚽ Ердос #22",
+      "🟥 Қанат #10",
+      "🟨 Нұролла #7"
+    ],
+    [
+      "🟥 Марат"
+    ],
+    [],
+    [
+      "⚽ Барлақ #8",
+      "⚽ Есболат #17"
+    ],
+    [
+      "🟨 Нұролла #7"
+    ],
+    [
+      "🟨 Қайнар #17"
+    ]
+  ],
+  "roundDurations": {
+    "7": 24,
+    "8": 24
+  },
+  "matchRedCards": [
+    {
+      "round": 4,
+      "teams": [
+        "JEBE",
+        "SAUR"
+      ],
+      "counts": {
+        "JEBE": 1
+      }
+    },
+    {
+      "round": 5,
+      "teams": [
+        "ZERDELI",
+        "DOSTAR"
+      ],
+      "counts": {
+        "ZERDELI": 1
+      }
+    },
+    {
+      "round": 8,
+      "teams": [
+        "JEBE",
+        "ULINGIR"
+      ],
+      "counts": {
+        "JEBE": 1
+      }
+    }
+  ],
+  "roundSchedules": {
+    "8": {
+      "starts": [
+        "21:00",
+        "21:31",
+        "22:02",
+        "22:33",
+        "23:04",
+        "23:34"
+      ],
+      "ends": [
+        "21:26",
+        "21:57",
+        "22:28",
+        "22:59",
+        "23:30",
+        "00:00"
+      ],
+      "halfMinutes": 12,
+      "halftimeMinutes": 2,
+      "elapsedMinutes": 26,
+      "preparationMinutes": [
+        5,
+        5,
+        5,
+        5,
+        4
+      ]
+    }
+  },
+  "round8Events": [
+    [
+      "⚽ Ердос #22 · 3′, 23′"
+    ],
+    [
+      "⚽ Дұман #7 · 24′"
+    ],
+    [
+      "🟨 Арыс #7 · 21′"
+    ],
+    [
+      "⚽ Али #17 · 9′",
+      "⚽ Қоныс #11 · 22′",
+      "🟨 Али #17 · 23′"
+    ],
+    [
+      "⚽ Жандос #10 · 18′"
+    ],
+    [
+      "⚽ Қанат #5 · 9′",
+      "⚽ Нұролла #7 · 19′"
+    ],
+    [
+      "⚽ Қайсар #9 · 4′, 22′",
+      "⚽ Қайнар #8 · 20′",
+      "🟨 Қайнар #8 · 14′",
+      "🟨 Жалын #30 · 9′, 24′ → 🟥"
+    ],
+    [
+      "⚽ Дұман #7 · 9′",
+      "⚽ Батыл #18 · 17′",
+      "⚽ Қайнар #17 · 19′"
+    ],
+    [
+      "⚽ Нәжи #10 · 5′",
+      "⚽ Жанас · 15′"
+    ],
+    [],
+    [
+      "⚽ Ерсін #10 · 5′",
+      "⚽ Берік #6 · 24′"
+    ],
+    []
+  ],
+  "round8Discipline": [
+    {
+      "team": "ZERDELI",
+      "player": "Арыс",
+      "number": 7,
+      "yellowMinutes": [
+        21
+      ]
+    },
+    {
+      "team": "MUZTAU",
+      "player": "Али",
+      "number": 17,
+      "yellowMinutes": [
+        23
+      ]
+    },
+    {
+      "team": "JEBE",
+      "player": "Қайнар",
+      "number": 8,
+      "yellowMinutes": [
+        14
+      ]
+    },
+    {
+      "team": "JEBE",
+      "player": "Жалын",
+      "number": 30,
+      "yellowMinutes": [
+        9,
+        24
+      ],
+      "red": "second-yellow"
+    }
+  ],
+  "dataNotes": [
+    "8-тур: Жанас голы 15′ — аты түзетілген; матч хаттамасындағы №17 мен тізімдегі №7 сәйкестігі тексеріледі.",
+    "Нұролла: 8-тур хаттамасында №7, бұрынғы сұрмергендер тізімінде №23; гол аты мен командасы бойынша біріктірілді.",
+    "9-тур: есімдер мен нөмірлер жаңа хаттама бойынша. Тілеухан голы аты/командасы бойынша біріктірілді; бұрын №19, қазір №12. Өзге ұқсас есімдер автоматты біріктірілген жоқ."
+  ],
+  "rosterArchive": [
+    {
+      "team": "JEBE",
+      "player": {
+        "name": "Парасат",
+        "number": 13,
+        "provisionalNumber": true,
+        "birthYear": 1986
+      },
+      "status": "departed"
+    },
+    {
+      "team": "JEBE",
+      "player": {
+        "name": "Мұхит",
+        "number": 28,
+        "provisionalNumber": true,
+        "birthYear": 1984
+      },
+      "status": "departed"
+    },
+    {
+      "team": "ZERDELI",
+      "player": {
+        "name": "Өркен",
+        "number": 10,
+        "provisionalNumber": false,
+        "birthYear": 1988
+      },
+      "status": "departed"
+    },
+    {
+      "team": "DOSTAR",
+      "player": {
+        "name": "Аман",
+        "birthYear": 1988,
+        "number": 2
+      },
+      "status": "departed"
+    },
+    {
+      "team": "DOSTAR",
+      "player": {
+        "name": "Ордагер",
+        "birthYear": 1991,
+        "number": 17
+      },
+      "status": "departed"
+    },
+    {
+      "team": "DOSTAR",
+      "player": {
+        "name": "Нұрбол",
+        "birthYear": 1988,
+        "number": 19
+      },
+      "status": "departed"
+    },
+    {
+      "team": "ESIL",
+      "player": {
+        "name": "Мерей",
+        "birthYear": 1988,
+        "number": 2
+      },
+      "status": "departed"
+    },
+    {
+      "team": "ESIL",
+      "player": {
+        "name": "Ермурат",
+        "birthYear": 1988,
+        "number": 8
+      },
+      "status": "not_in_latest_roster"
+    },
+    {
+      "team": "QOSSHY",
+      "player": {
+        "name": "Ермек",
+        "birthYear": 1983,
+        "number": 6
+      },
+      "status": "departed"
+    },
+    {
+      "team": "QOSSHY",
+      "player": {
+        "name": "Бауырбек",
+        "birthYear": 1991,
+        "number": 13,
+        "position": "GK"
+      },
+      "status": "departed"
+    },
+    {
+      "team": "MUZTAU",
+      "player": {
+        "name": "Бегізат",
+        "birthYear": 1991,
+        "number": 4
+      },
+      "status": "departed"
+    },
+    {
+      "team": "ULINGIR",
+      "player": {
+        "name": "Жұмабек",
+        "birthYear": 1991,
+        "number": 5
+      },
+      "status": "departed"
+    },
+    {
+      "team": "ULINGIR",
+      "player": {
+        "name": "Айбол",
+        "birthYear": 1991,
+        "number": 18
+      },
+      "status": "departed"
+    },
+    {
+      "team": "TURAN",
+      "player": {
+        "name": "Мұхамет",
+        "birthYear": 1989,
+        "number": 12
+      },
+      "status": "departed"
+    }
+  ],
+  "transferUpdates": {
+    "confirmedOn": "2026-11-13",
+    "entries": [
+      {
+        "type": "transfer",
+        "name": "Жалын",
+        "birthYear": 1991,
+        "from": "MUZTAU",
+        "to": "JEBE",
+        "fromNumber": 22,
+        "number": 30,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 3940000,
+          "signingBonus": 720000,
+          "playerContractTotal": 4660000,
+          "transferFee": 23720000
+        }
+      },
+      {
+        "type": "departure",
+        "name": "Парасат",
+        "birthYear": 1986,
+        "from": "JEBE",
+        "to": null,
+        "number": 13
+      },
+      {
+        "type": "departure",
+        "name": "Мұхит",
+        "birthYear": 1984,
+        "from": "JEBE",
+        "to": null,
+        "number": 28
+      },
+      {
+        "type": "departure",
+        "name": "Өркен",
+        "birthYear": 1988,
+        "from": "ZERDELI",
+        "to": null,
+        "number": 10
+      },
+      {
+        "type": "departure",
+        "name": "Аман",
+        "birthYear": 1988,
+        "from": "DOSTAR",
+        "to": null,
+        "number": 2
+      },
+      {
+        "type": "departure",
+        "name": "Ордагер",
+        "birthYear": 1991,
+        "from": "DOSTAR",
+        "to": null,
+        "number": 17
+      },
+      {
+        "type": "departure",
+        "name": "Нұрбол",
+        "birthYear": 1988,
+        "from": "DOSTAR",
+        "to": null,
+        "number": 19
+      },
+      {
+        "type": "departure",
+        "name": "Мерей",
+        "birthYear": 1988,
+        "from": "ESIL",
+        "to": null,
+        "number": 2
+      },
+      {
+        "type": "departure",
+        "name": "Ермек",
+        "birthYear": 1983,
+        "from": "QOSSHY",
+        "to": null,
+        "number": 6
+      },
+      {
+        "type": "departure",
+        "name": "Бауырбек",
+        "birthYear": 1991,
+        "from": "QOSSHY",
+        "to": null,
+        "number": 13
+      },
+      {
+        "type": "departure",
+        "name": "Бегізат",
+        "birthYear": 1991,
+        "from": "MUZTAU",
+        "to": null,
+        "number": 4
+      },
+      {
+        "type": "departure",
+        "name": "Жұмабек",
+        "birthYear": 1991,
+        "from": "ULINGIR",
+        "to": null,
+        "number": 5
+      },
+      {
+        "type": "departure",
+        "name": "Айбол",
+        "birthYear": 1991,
+        "from": "ULINGIR",
+        "to": null,
+        "number": 18
+      },
+      {
+        "type": "arrival",
+        "name": "Нұрлыбек",
+        "birthYear": 1986,
+        "from": null,
+        "to": "MUZTAU",
+        "number": 86,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 4770000,
+          "signingBonus": 480000,
+          "playerContractTotal": 5250000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Жанат",
+        "birthYear": 1982,
+        "from": null,
+        "to": "MUZTAU",
+        "number": 22,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 3740000,
+          "signingBonus": 420000,
+          "playerContractTotal": 4160000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Рысбай Бибол",
+        "birthYear": 1989,
+        "from": null,
+        "to": "SAUR",
+        "number": null,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 3700000,
+          "signingBonus": 390000,
+          "playerContractTotal": 4090000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Арай",
+        "birthYear": 1986,
+        "from": null,
+        "to": "DOSTAR",
+        "number": null,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 3810000,
+          "signingBonus": 500000,
+          "playerContractTotal": 4310000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Қанат",
+        "birthYear": 1990,
+        "from": null,
+        "to": "DOSTAR",
+        "number": null,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 4160000,
+          "signingBonus": 620000,
+          "playerContractTotal": 4780000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Бауыржан",
+        "birthYear": 1986,
+        "from": null,
+        "to": "DOSTAR",
+        "number": null,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 4800000,
+          "signingBonus": 840000,
+          "playerContractTotal": 5640000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Шадыман",
+        "birthYear": 1991,
+        "from": null,
+        "to": "JEBE",
+        "number": 66,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 4860000,
+          "signingBonus": 730000,
+          "playerContractTotal": 5590000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Ернур",
+        "birthYear": 1991,
+        "from": null,
+        "to": "JEBE",
+        "number": 7,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 5320000,
+          "signingBonus": 1050000,
+          "playerContractTotal": 6370000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Қаният",
+        "birthYear": 1982,
+        "from": null,
+        "to": "QOSSHY",
+        "number": null,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 5070000,
+          "signingBonus": 750000,
+          "playerContractTotal": 5820000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Арыстан",
+        "birthYear": 1987,
+        "from": null,
+        "to": "QOSSHY",
+        "number": 90,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 4990000,
+          "signingBonus": 660000,
+          "playerContractTotal": 5650000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Қадан Еркін",
+        "birthYear": 1987,
+        "from": null,
+        "to": "ULINGIR",
+        "number": 23,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 4930000,
+          "signingBonus": 560000,
+          "playerContractTotal": 5490000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Қайрат",
+        "birthYear": 1988,
+        "from": null,
+        "to": "ULINGIR",
+        "number": 3,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 3920000,
+          "signingBonus": 730000,
+          "playerContractTotal": 4650000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Айдос",
+        "birthYear": 1981,
+        "from": null,
+        "to": "ESIL",
+        "number": 8,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 3750000,
+          "signingBonus": 560000,
+          "playerContractTotal": 4310000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Жұмабек",
+        "birthYear": 1987,
+        "from": null,
+        "to": "ESIL",
+        "number": 2,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 5060000,
+          "signingBonus": 710000,
+          "playerContractTotal": 5770000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "arrival",
+        "name": "Азамат",
+        "birthYear": 1986,
+        "from": null,
+        "to": "TURAN",
+        "number": 12,
+        "feeDisclosure": "simulated",
+        "contractSeasons": 1,
+        "simulatedContract": {
+          "currency": "USD",
+          "seasonSalary": 5110000,
+          "signingBonus": 940000,
+          "playerContractTotal": 6050000,
+          "transferFee": null
+        }
+      },
+      {
+        "type": "departure",
+        "name": "Мұхамет",
+        "birthYear": 1989,
+        "from": "TURAN",
+        "to": null,
+        "number": 12
+      }
+    ],
+    "simulationBasis": {
+      "isSimulation": true,
+      "transferBenchmarkUSD": 25086000,
+      "salaryBenchmarkUSD": 4520733.5,
+      "randomVariation": 0.2,
+      "signingBonusRule": "10–20% of season salary; invented simulation assumption, not a verified EPL average",
+      "sources": [
+        "https://hns.family/files/documents/32320/UEFA-european-club-talent-and-competition-landscape-2025.pdf",
+        "https://www.forvismazars.com/uk/en/insights/corporate-tax-insights/premier-league-player-tax-bills-could-exceed-2.1m",
+        "https://data.ecb.europa.eu/data/concepts/united-states-dollar",
+        "https://alfred.stlouisfed.org/series?seid=AEXUSUK"
+      ]
+    }
+  },
+  "rosterUpdatedAt": "2026-11-13",
+  "suspensions": [
+    {
+      "team": "JEBE",
+      "player": "Жалын",
+      "number": 30,
+      "round": 9,
+      "opponent": "ZERDELI",
+      "matches": 1,
+      "reason": "Екі сары қағаз",
+      "sourceRound": 8
+    },
+    {
+      "team": "JEBE",
+      "player": "Қайсар",
+      "number": 9,
+      "round": 10,
+      "opponent": "QOSSHY",
+      "matches": 1,
+      "reason": "Қатарынан екі матчта сары қағаз",
+      "sourceRound": 9
+    },
+    {
+      "team": "DOSTAR",
+      "player": "Болат",
+      "number": 7,
+      "round": 12,
+      "opponent": "ULINGIR",
+      "matches": 1,
+      "reason": "Қатарынан екі матчта сары қағаз: 10-турда ZERDELI-ге қарсы 13′, 11-турда MUZTAU-ға қарсы 22′.",
+      "sourceRound": 11
+    }
+  ],
+  "round9Events": [
+    [
+      "⚽ Арыс #7 · 2′",
+      "⚽ Даулет #9 · 7′",
+      "⚽ Болат #2 · 27′"
+    ],
+    [
+      "⚽ Екпін #10 · 8′, 22′",
+      "🟨 Парланбек #5 · 13′",
+      "⚽ Қайнар #8 · 15′",
+      "🟨 Қайсар #9 · 20′",
+      "⚽ Мұрат #4 · 21′",
+      "⚽ Мұхит #17 · 22′",
+      "⚽ Садет #2 · 26′",
+      "⚽ Өркен #10 · 27′ · Автогол (ZERDELI)"
+    ],
+    [
+      "⚽ Уахит #84 · 17′, 27′"
+    ],
+    [
+      "⚽ Нәжи #10 · 1′, 7′",
+      "⚽ Ризабек #17 · 11′",
+      "⚽ Азамат #12 · 12′",
+      "⚽ Ерзат #23 · 25′",
+      "🟨 Есхат #1 · 26′"
+    ],
+    [
+      "🟨 Жұман #12 · 20′",
+      "⚽ Айдын #10 · 22′",
+      "⚽ Айдос #11 · 26′"
+    ],
+    [
+      "⚽ Тілеухан #12 · 7′"
+    ],
+    [
+      "🟨 Қанат #10 · 7′"
+    ],
+    [
+      "⚽ Нұрболат #11 · 11′",
+      "⚽ Қанат #9 · 13′, 28′",
+      "⚽ Сәлім #12 · 22′"
+    ],
+    [
+      "⚽ Екпін #10 · 5′",
+      "⚽ Қайсар #9 · 11′",
+      "⚽ Қайнар #8 · 14′",
+      "🟨 Қайнар #8 · 20′",
+      "🟨 Қайсар #9 · 20′"
+    ],
+    [
+      "⚽ Екпін #10 · 10′ · Автогол (JEBE)",
+      "⚽ Базың #17 · 17′ · Пенальти",
+      "⚽ Ерсін #10 · 25′, 28′, 29′"
+    ]
+  ],
+  "roundVenues": {
+    "10": {
+      "name": "Ozen Arena",
+      "twoGis": "https://2gis.kz/astana/geo/70000001085680339?inv_by=076abe4942f24389bb446e1ad2c6b9b7&inv_ts=1795230427"
+    },
+    "11": {
+      "name": "Ozen Arena",
+      "twoGis": "https://2gis.kz/astana/geo/70000001085680339?inv_by=076abe4942f24389bb446e1ad2c6b9b7&inv_ts=1795230427"
+    },
+    "12": {
+      "name": "Ozen Arena",
+      "twoGis": "https://2gis.kz/astana/geo/70000001085680339?inv_by=076abe4942f24389bb446e1ad2c6b9b7&inv_ts=1795230427"
+    },
+    "13": {
+      "name": "Ozen Arena",
+      "twoGis": "https://2gis.kz/astana/geo/70000001085680339?inv_by=076abe4942f24389bb446e1ad2c6b9b7&inv_ts=1795230427"
+    },
+    "14": {
+      "name": "Ozen Arena",
+      "twoGis": "https://2gis.kz/astana/geo/70000001085680339?inv_by=076abe4942f24389bb446e1ad2c6b9b7&inv_ts=1795230427"
+    }
+  },
+  "sponsor": null,
+  "round10Events": [
+    [
+      "⚽ Сәлім #12 · 17′",
+      "⚽ Өміршат #7 · 23′",
+      "⚽ Өміршат #7 · 25′",
+      "⚽ Өміршат #7 · 27′"
+    ],
+    [],
+    [
+      "⚽ Жанас #7 · 4′",
+      "🟨 Шалқар #13 · 14′"
+    ],
+    [
+      "⚽ Болат #7 · 13′",
+      "🟨 Базың #87 · 20′"
+    ],
+    [
+      "⚽ Дәурен #86 · 5′",
+      "⚽ Ерзат #23 · 23′"
+    ],
+    [
+      "⚽ Екпін #10 · 18′",
+      "⚽ Ернұр #7 · 25′"
+    ],
+    [
+      "⚽ Барлақ #8 · 26′"
+    ],
+    [
+      "🟨 Болат #7 · 13′",
+      "⚽ Болат #7 · 16′",
+      "⚽ Болат #7 · 20′",
+      "🟨 Ерсін #10 · 21′",
+      "⚽ Ерсін #10 · 25′"
+    ],
+    [
+      "⚽ Қанат #5 · 7′",
+      "⚽ Мұса #6 · 16′",
+      "⚽ Нұролла #7 · 22′",
+      "🟨 Қанат #5 · 30′"
+    ],
+    [
+      "⚽ Ұлан #7 · 1′",
+      "⚽ Шеризат #9 · 2′",
+      "🟨 Ұлан #7 · 12′",
+      "⚽ Ұлан #7 · 13′",
+      "⚽ Ұлан #7 · 14′"
+    ]
+  ],
+  "round11Events": [
+    [
+      "🟨 Марат #88 · 23′"
+    ],
+    [
+      "🟨 Талант #3 · 3′",
+      "⚽ Ақыл #11 · 19′"
+    ],
+    [
+      "⚽ Барлық #8 · 20′"
+    ],
+    [
+      "⚽ Нұрболат #6 · 5′",
+      "⚽ Жанас #7 · 10′",
+      "⚽ Ерзат #23 · 18′",
+      "⚽ Нәжи #10 · 23′",
+      "⚽ Мұхтар #3 · 25′",
+      "⚽ Шалқар #13 · 27′",
+      "⚽ Азамат #12 · 30′"
+    ],
+    [
+      "⚽ Өміршат #7 · 14′",
+      "⚽ Али #17 · 17′",
+      "🟨 Қанат #9 · 27′"
+    ],
+    [
+      "⚽ Болат #7 · 8′",
+      "🟨 Базың #87 · 11′",
+      "⚽ Болат #7 · 16′",
+      "⚽ Есбол #8 · 18′",
+      "🟨 Болат #7 · 22′",
+      "⚽ Есбол #8 · 23′"
+    ],
+    [
+      "⚽ Садет #2 · 12′"
+    ],
+    [
+      "⚽ Қанат #10 · 10′",
+      "🟨 Қанат #10 · 15′",
+      "⚽ Нұролла #7 · 19′",
+      "⚽ Қанат #5 · 23′",
+      "⚽ Нұролла #7 · 25′"
+    ],
+    [
+      "⚽ Ерсін #11 · 7′",
+      "⚽ Ерсін #11 · 11′",
+      "⚽ Ерсін #11 · 19′",
+      "⚽ Ерсін #11 · 21′",
+      "⚽ Ерсін #11 · 28′"
+    ],
+    [
+      "⚽ Еркін #23 · 5′",
+      "⚽ Автогол · ZERDELI · Ерсін #11 · 16′",
+      "⚽ Думан #7 · 23′"
+    ]
+  ],
+  "resultPosters": {},
+  "_previewFixture": true,
+  "_previewNote": "Captured public GET from https://astanabl.kz for local preview only. Not a replacement data model. The app still requests the live endpoint paths."
+}

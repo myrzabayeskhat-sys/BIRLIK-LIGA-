@@ -1,0 +1,159 @@
+{
+  "views": [
+    {
+      "width": 320,
+      "home": {
+        "overflow": 0,
+        "brandLines": 1,
+        "brandText": "ASTANA BIRLIK LIGA",
+        "thirdText": "Турнирлік кесте",
+        "thirdClipped": false,
+        "thirdInView": true,
+        "navMinH": 44,
+        "lastFullyVisible": true,
+        "lastText": "Трансфер",
+        "dots": [
+          {
+            "label": "ZERDELI – SAUR",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "TURAN – ESIL",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "QOSSHY – MUZTAU",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "DOSTAR – ULINGIR",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "JEBE – ESIL",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "tiny": [],
+        "yandex": false,
+        "font": "\"Golos Text\", \"Segoe UI\", system-ui, sans-serif",
+        "golosLoaded": true,
+        "kazakh": "Әә Ғғ Ққ Ңң Өө Ұұ Үү Һһ Іі",
+        "swiperClass": "swiper swiper-cards swiper-3d swiper-initialized swiper-horizontal swiper-watch-progress",
+        "autoplay": false,
+        "source": "fixture"
+      }
+    },
+    {
+      "width": 390,
+      "home": {
+        "overflow": 0,
+        "brandLines": 1,
+        "brandText": "ASTANA BIRLIK LIGA",
+        "thirdText": "Турнирлік кесте",
+        "thirdClipped": false,
+        "thirdInView": true,
+        "navMinH": 44,
+        "lastFullyVisible": true,
+        "lastText": "Трансфер",
+        "dots": [
+          {
+            "label": "ZERDELI – SAUR",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "TURAN – ESIL",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "QOSSHY – MUZTAU",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "DOSTAR – ULINGIR",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "JEBE – ESIL",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "tiny": [],
+        "yandex": false,
+        "font": "\"Golos Text\", \"Segoe UI\", system-ui, sans-serif",
+        "golosLoaded": true,
+        "kazakh": "Әә Ғғ Ққ Ңң Өө Ұұ Үү Һһ Іі",
+        "swiperClass": "swiper swiper-cards swiper-3d swiper-initialized swiper-horizontal swiper-watch-progress",
+        "autoplay": false,
+        "source": "fixture"
+      }
+    },
+    {
+      "width": 1280,
+      "home": {
+        "overflow": 0,
+        "brandLines": 1,
+        "brandText": "ASTANA BIRLIK LIGA",
+        "thirdText": "Турнирлік кесте",
+        "thirdClipped": false,
+        "thirdInView": true,
+        "navMinH": 44,
+        "lastFullyVisible": true,
+        "lastText": "Трансфер",
+        "dots": [
+          {
+            "label": "ZERDELI – SAUR",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "TURAN – ESIL",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "QOSSHY – MUZTAU",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "DOSTAR – ULINGIR",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "JEBE – ESIL",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "tiny": [],
+        "yandex": false,
+        "font": "\"Golos Text\", \"Segoe UI\", system-ui, sans-serif",
+        "golosLoaded": true,
+        "kazakh": "Әә Ғғ Ққ Ңң Өө Ұұ Үү Һһ Іі",
+        "swiperClass": "swiper swiper-cards swiper-3d swiper-initialized swiper-horizontal swiper-watch-progress",
+        "autoplay": false,
+        "source": "fixture"
+      }
+    }
+  ],
+  "problems": [],
+  "reducedMotion": {
+    "glow": "none",
+    "trace": "none",
+    "cards": false,
+    "slide": true
+  },
+  "consoleErrors": []
+}
